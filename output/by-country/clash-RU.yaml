@@ -12,20 +12,35 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - aceo
-  server: 91.215.42.128
+  server: cdn.playremote.stream
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.dobrotogether.fun
+  servername: cdn.playremote.stream
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.dobrotogether.fun
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  tls: true
+  servername: trx.tools
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - aceo
   - 🇷🇺 俄罗斯 (Russia) 02 - aceo
+  - 🇷🇺 俄罗斯 (Russia) 03 - aceo
 rules:
 - MATCH,PROXIES
