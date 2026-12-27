@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - aceo",
-      "server": "168.222.66.18",
+      "server": "168.222.66.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - aceo",
-      "server": "168.222.66.9",
+      "server": "168.222.66.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -35,6 +35,26 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - aceo",
+      "server": "bg.puflino.com",
+      "server_port": 443,
+      "uuid": "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9",
+      "tls": {
+        "enabled": true,
+        "server_name": "bg.guildharbor.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - aceo",
       "server": "104.17.148.22",
       "server_port": 8443,
       "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
@@ -66,7 +86,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - aceo",
         "🇹🇷 土耳其 (Turkey) 02 - aceo",
         "🇹🇷 土耳其 (Turkey) 03 - aceo",
-        "🇹🇷 土耳其 (Turkey) 04 - aceo"
+        "🇹🇷 土耳其 (Turkey) 04 - aceo",
+        "🇹🇷 土耳其 (Turkey) 05 - aceo"
       ]
     },
     {
@@ -76,7 +97,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - aceo",
         "🇹🇷 土耳其 (Turkey) 02 - aceo",
         "🇹🇷 土耳其 (Turkey) 03 - aceo",
-        "🇹🇷 土耳其 (Turkey) 04 - aceo"
+        "🇹🇷 土耳其 (Turkey) 04 - aceo",
+        "🇹🇷 土耳其 (Turkey) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
