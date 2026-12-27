@@ -12,8 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - aceo",
+      "server": "5.253.176.70",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - aceo",
       "server": "158.173.197.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,7 +34,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - aceo",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo",
       "server": "158.173.197.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +47,30 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - aceo",
+      "server": "109.120.155.155",
+      "server_port": 444,
+      "uuid": "99ab6748-3d57-4562-9451-843c15960b9b",
+      "tls": {
+        "enabled": true,
+        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - aceo",
       "server": "2.27.243.120",
       "server_port": 443,
       "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
@@ -65,7 +96,9 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 - aceo",
         "🇪🇪 爱沙尼亚 (Estonia) 02 - aceo",
         "🇪🇪 爱沙尼亚 (Estonia) 03 - aceo",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 - aceo",
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - aceo"
       ]
     },
     {
@@ -75,7 +108,9 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 - aceo",
         "🇪🇪 爱沙尼亚 (Estonia) 02 - aceo",
         "🇪🇪 爱沙尼亚 (Estonia) 03 - aceo",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 - aceo",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 - aceo",
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
