@@ -16,6 +16,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 02 - aceo
+  server: 66.151.34.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
+  tls: true
+  reality-opts:
+    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
+    short-id: '92'
+  servername: 5post-gate.x5.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - aceo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -27,18 +39,6 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 - aceo
-  server: 66.151.34.234
-  port: 443
-  udp: true
-  type: vless
-  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
-  tls: true
-  reality-opts:
-    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
-    short-id: '92'
-  servername: 5post-gate.x5.ru
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES

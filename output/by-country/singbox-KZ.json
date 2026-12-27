@@ -17,20 +17,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo",
-      "server": "89.44.193.52",
+      "server": "2.27.130.64",
       "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
+      "uuid": "2a33b816-991a-4a10-8dd4-d570758dc484",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "zhongya.glnyhlgc.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/7788/secret"
+        "server_name": "kz.pink-service.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
+          "short_id": "86b80f1e713a33ad"
+        }
       }
     },
     {
