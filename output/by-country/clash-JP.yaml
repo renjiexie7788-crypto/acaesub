@@ -5,83 +5,83 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - aceo
-  server: 149.88.103.207
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 02 - aceo
-  server: 8.216.17.52
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 03 - aceo
-  server: 8.216.9.154
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 04 - aceo
-  server: 8.216.9.142
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 05 - aceo
-  server: 8.211.128.146
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 06 - aceo
-  server: 8.216.15.55
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 07 - aceo
-  server: 82.47.148.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 08 - aceo
-  server: 163.8.44.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 09 - aceo
-  server: 104.105.137.70
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: rTAXUE1Txj2TDUAV6OCwWw
-- name: 🇯🇵 日本 (Japan) 10 - aceo
   server: 163.8.44.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 11 - aceo
-  server: 82.47.148.27
+- name: 🇯🇵 日本 (Japan) 02 - aceo
+  server: 163.8.44.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 12 - aceo
+- name: 🇯🇵 日本 (Japan) 03 - aceo
+  server: 8.216.4.158
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 04 - aceo
+  server: 104.105.137.70
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: rTAXUE1Txj2TDUAV6OCwWw
+- name: 🇯🇵 日本 (Japan) 05 - aceo
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - aceo
+  server: 149.88.103.207
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 07 - aceo
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - aceo
+  server: 8.209.196.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - aceo
+  server: 8.209.221.183
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 10 - aceo
+  server: 172.66.214.132
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇯🇵 日本 (Japan) 11 - aceo
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -92,20 +92,39 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+- name: 🇯🇵 日本 (Japan) 12 - aceo
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
 - name: 🇯🇵 日本 (Japan) 13 - aceo
-  server: 161.33.20.255
-  port: 8880
+  server: 185.184.223.135
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 14 - aceo
+  server: 163.8.44.8
+  port: 1270
   udp: true
   type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 14 - aceo
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 15 - aceo
   server: 88.216.193.204
   port: 443
   udp: true
@@ -118,7 +137,20 @@ proxies:
     short-id: cb8f5700dbc2f15f
   servername: jp.bvps.cloud
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 15 - aceo
+- name: 🇯🇵 日本 (Japan) 16 - aceo
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 17 - aceo
   server: 163.8.44.17
   port: 1270
   udp: true
@@ -129,49 +161,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 16 - aceo
-  server: 23.175.24.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 17 - aceo
-  server: 47.74.27.11
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
 - name: 🇯🇵 日本 (Japan) 18 - aceo
-  server: 82.47.148.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 19 - aceo
-  server: 163.8.44.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 20 - aceo
   server: 45.63.127.213
   port: 443
   udp: true
@@ -188,57 +178,27 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 21 - aceo
-  server: 82.47.148.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 22 - aceo
-  server: 185.184.223.135
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: 185.184.223.135
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 23 - aceo
-  server: 82.47.148.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 24 - aceo
-  server: 8.216.8.176
+- name: 🇯🇵 日本 (Japan) 19 - aceo
+  server: 8.209.222.150
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 25 - aceo
-  server: 188.114.99.0
-  port: 443
+- name: 🇯🇵 日本 (Japan) 20 - aceo
+  server: 8.211.130.59
+  port: 5555
   udp: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: tyxyws
-    headers:
-      Host: jp3.yohototo.top
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 21 - aceo
+  server: 8.216.9.42
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 proxy-groups:
 - name: PROXIES
   type: select
@@ -265,10 +225,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 19 - aceo
   - 🇯🇵 日本 (Japan) 20 - aceo
   - 🇯🇵 日本 (Japan) 21 - aceo
-  - 🇯🇵 日本 (Japan) 22 - aceo
-  - 🇯🇵 日本 (Japan) 23 - aceo
-  - 🇯🇵 日本 (Japan) 24 - aceo
-  - 🇯🇵 日本 (Japan) 25 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -295,9 +251,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 19 - aceo
   - 🇯🇵 日本 (Japan) 20 - aceo
   - 🇯🇵 日本 (Japan) 21 - aceo
-  - 🇯🇵 日本 (Japan) 22 - aceo
-  - 🇯🇵 日本 (Japan) 23 - aceo
-  - 🇯🇵 日本 (Japan) 24 - aceo
-  - 🇯🇵 日本 (Japan) 25 - aceo
 rules:
 - MATCH,PROXIES
