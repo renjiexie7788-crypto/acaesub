@@ -12,9 +12,22 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇿 捷克 (Czech) 02 - aceo",
-      "server": "arubcheck2.footballfantasyforum.com",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 - aceo",
+      "server": "81.2.237.88",
       "server_port": 8443,
       "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
       "tls": {
@@ -32,48 +45,13 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 03 - aceo",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 04 - aceo",
-      "server": "46.28.70.173",
-      "server_port": 443,
-      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY",
-          "short_id": "2c15383bd35ced09"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - aceo",
         "🇨🇿 捷克 (Czech) 02 - aceo",
-        "🇨🇿 捷克 (Czech) 03 - aceo",
-        "🇨🇿 捷克 (Czech) 04 - aceo"
+        "🇨🇿 捷克 (Czech) 03 - aceo"
       ]
     },
     {
@@ -82,8 +60,7 @@
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - aceo",
         "🇨🇿 捷克 (Czech) 02 - aceo",
-        "🇨🇿 捷克 (Czech) 03 - aceo",
-        "🇨🇿 捷克 (Czech) 04 - aceo"
+        "🇨🇿 捷克 (Czech) 03 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

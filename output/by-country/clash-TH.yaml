@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - aceo
-  server: 82.110.49.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 02 - aceo
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -28,6 +17,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇹🇭 泰国 (Thailand) 02 - aceo
+  server: 82.110.49.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - aceo
   server: 82.110.49.16
   port: 52014
@@ -53,6 +53,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - aceo
+  server: 117.18.125.227
+  port: 33000
+  udp: true
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: maps.google.com
+  skip-cert-verify: true
+- name: 🇹🇭 泰国 (Thailand) 06 - aceo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -74,6 +82,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - aceo
   - 🇹🇭 泰国 (Thailand) 04 - aceo
   - 🇹🇭 泰国 (Thailand) 05 - aceo
+  - 🇹🇭 泰国 (Thailand) 06 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +93,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - aceo
   - 🇹🇭 泰国 (Thailand) 04 - aceo
   - 🇹🇭 泰国 (Thailand) 05 - aceo
+  - 🇹🇭 泰国 (Thailand) 06 - aceo
 rules:
 - MATCH,PROXIES
