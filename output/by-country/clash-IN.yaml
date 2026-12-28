@@ -46,19 +46,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 05 - aceo
-  server: 103.227.210.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
-    short-id: 8a3e55808583dedd
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -68,7 +55,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
   - 🇮🇳 印度 (India) 04 - aceo
-  - 🇮🇳 印度 (India) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +64,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
   - 🇮🇳 印度 (India) 04 - aceo
-  - 🇮🇳 印度 (India) 05 - aceo
 rules:
 - MATCH,PROXIES

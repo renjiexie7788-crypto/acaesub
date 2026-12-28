@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01 - aceo
-  server: 82.110.60.89
+  server: 82.110.60.44
   port: 1270
   udp: true
   type: vmess
@@ -38,7 +38,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 04 - aceo
-  server: 82.110.60.44
+  server: 82.110.60.89
   port: 1270
   udp: true
   type: vmess
@@ -48,13 +48,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 05 - aceo
-  server: 152.53.1.57
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 02 - aceo
   - 🇦🇹 奥地利 (Austria) 03 - aceo
   - 🇦🇹 奥地利 (Austria) 04 - aceo
-  - 🇦🇹 奥地利 (Austria) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,6 +66,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 02 - aceo
   - 🇦🇹 奥地利 (Austria) 03 - aceo
   - 🇦🇹 奥地利 (Austria) 04 - aceo
-  - 🇦🇹 奥地利 (Austria) 05 - aceo
 rules:
 - MATCH,PROXIES

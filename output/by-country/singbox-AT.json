@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 01 - aceo",
-      "server": "82.110.60.89",
+      "server": "82.110.60.44",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -45,7 +45,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 04 - aceo",
-      "server": "82.110.60.44",
+      "server": "82.110.60.89",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -56,14 +56,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 05 - aceo",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -71,8 +63,7 @@
         "🇦🇹 奥地利 (Austria) 01 - aceo",
         "🇦🇹 奥地利 (Austria) 02 - aceo",
         "🇦🇹 奥地利 (Austria) 03 - aceo",
-        "🇦🇹 奥地利 (Austria) 04 - aceo",
-        "🇦🇹 奥地利 (Austria) 05 - aceo"
+        "🇦🇹 奥地利 (Austria) 04 - aceo"
       ]
     },
     {
@@ -82,8 +73,7 @@
         "🇦🇹 奥地利 (Austria) 01 - aceo",
         "🇦🇹 奥地利 (Austria) 02 - aceo",
         "🇦🇹 奥地利 (Austria) 03 - aceo",
-        "🇦🇹 奥地利 (Austria) 04 - aceo",
-        "🇦🇹 奥地利 (Austria) 05 - aceo"
+        "🇦🇹 奥地利 (Austria) 04 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

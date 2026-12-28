@@ -36,17 +36,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - aceo
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - aceo
   server: 5.180.52.135
   port: 443
   udp: true
@@ -66,7 +55,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - aceo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - aceo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -76,6 +64,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - aceo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - aceo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - aceo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - aceo
 rules:
 - MATCH,PROXIES
