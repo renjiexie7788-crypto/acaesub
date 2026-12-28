@@ -5,19 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - aceo
-  server: 149.88.103.207
-  port: 19999
+  server: 57.129.130.200
+  port: 52014
+  udp: true
+  type: vless
+  uuid: c8b0617e-010f-43a8-b3d0-d5358febf0c9
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 02 - aceo
+  server: 47.74.0.207
+  port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 02 - aceo
-  server: 104.105.137.70
-  port: 1081
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: rTAXUE1Txj2TDUAV6OCwWw
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - aceo
   server: 163.8.44.18
   port: 19999
@@ -26,18 +34,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇯🇵 日本 (Japan) 04 - aceo
-  server: 168.110.63.247
-  port: 8081
+  server: 8.216.9.217
+  port: 5555
   udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - aceo
   server: 103.137.215.121
   port: 443
@@ -62,10 +64,43 @@ proxies:
   network: ws
   ws-opts:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 07 - aceo
-  server: 163.8.44.8
+  server: 80.240.18.227
+  port: 10051
+  udp: true
+  type: vless
+  uuid: d161dcf1-fde2-44cc-b08d-d8944895e842
+  tls: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+- name: 🇯🇵 日本 (Japan) 08 - aceo
+  server: 149.88.103.207
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 09 - aceo
+  server: 82.47.148.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 10 - aceo
+  server: 163.8.44.17
   port: 1270
   udp: true
   type: vmess
@@ -75,30 +110,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 08 - aceo
-  server: 185.184.223.135
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: maps.google.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 09 - aceo
-  server: 139.162.91.137
-  port: 443
+- name: 🇯🇵 日本 (Japan) 11 - aceo
+  server: 5.9.117.252
+  port: 4433
   udp: true
   type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  uuid: ef286b0e-21ed-4e2b-9110-e2ddc7627892
   tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 10 - aceo
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇯🇵 日本 (Japan) 12 - aceo
+  server: 109.120.155.155
+  port: 444
+  udp: true
+  type: vless
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇯🇵 日本 (Japan) 13 - aceo
   server: 45.63.127.213
   port: 443
   udp: true
@@ -115,48 +157,35 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 11 - aceo
-  server: 45.76.100.165
+- name: 🇯🇵 日本 (Japan) 14 - aceo
+  server: 96.62.214.20
   port: 443
   udp: true
   type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  tls: true
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 12 - aceo
-  server: 140.238.55.215
-  port: 46935
-  udp: true
-  type: vless
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: e582410c5e3ccd68
-  servername: yahoo.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 13 - aceo
-  server: 163.8.44.17
-  port: 1270
+    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+    short-id: 4c9c63a5f4c30175
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 15 - aceo
+  server: 45.77.241.190
+  port: 8441
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
   tls: true
-  servername: xmfhlpy.com
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 14 - aceo
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇯🇵 日本 (Japan) 16 - aceo
   server: x.jimobenpao.com
   port: 443
   udp: true
@@ -168,19 +197,21 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇯🇵 日本 (Japan) 15 - aceo
-  server: 82.47.148.16
-  port: 52014
+- name: 🇯🇵 日本 (Japan) 17 - aceo
+  server: 162.159.152.81
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -201,6 +232,8 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 13 - aceo
   - 🇯🇵 日本 (Japan) 14 - aceo
   - 🇯🇵 日本 (Japan) 15 - aceo
+  - 🇯🇵 日本 (Japan) 16 - aceo
+  - 🇯🇵 日本 (Japan) 17 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -221,5 +254,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 13 - aceo
   - 🇯🇵 日本 (Japan) 14 - aceo
   - 🇯🇵 日本 (Japan) 15 - aceo
+  - 🇯🇵 日本 (Japan) 16 - aceo
+  - 🇯🇵 日本 (Japan) 17 - aceo
 rules:
 - MATCH,PROXIES
