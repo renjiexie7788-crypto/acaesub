@@ -23,19 +23,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 03 - aceo
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 04 - aceo
   server: 155.117.141.6
   port: 11371
   udp: true
@@ -46,6 +35,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 04 - aceo
+  server: 155.117.141.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 05 - aceo
+  server: 103.227.210.196
+  port: 443
+  udp: true
+  type: vless
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +68,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
   - 🇮🇳 印度 (India) 04 - aceo
+  - 🇮🇳 印度 (India) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +78,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - aceo
   - 🇮🇳 印度 (India) 03 - aceo
   - 🇮🇳 印度 (India) 04 - aceo
+  - 🇮🇳 印度 (India) 05 - aceo
 rules:
 - MATCH,PROXIES

@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
-      "server": "151.244.14.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - aceo",
-      "server": "152.233.3.33",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - aceo",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - aceo",
       "server": "47.250.135.244",
       "server_port": 10000,
       "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
@@ -29,11 +13,32 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - aceo",
-      "server": "151.244.14.18",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - aceo",
+      "server": "151.244.14.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - aceo",
+      "server": "152.233.3.33",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - aceo",
+      "server": "152.233.3.33",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
@@ -49,21 +54,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - aceo",
-      "server": "152.233.3.33",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 07 - aceo",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - aceo",
       "server": "209.92.170.222",
       "server_port": 443,
       "uuid": "ed7aa612-07d5-42e6-b578-c229aac1585c",
@@ -92,8 +84,7 @@
         "🇲🇾 马来西亚 (Malaysia) 03 - aceo",
         "🇲🇾 马来西亚 (Malaysia) 04 - aceo",
         "🇲🇾 马来西亚 (Malaysia) 05 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 06 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 07 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 06 - aceo"
       ]
     },
     {
@@ -105,8 +96,7 @@
         "🇲🇾 马来西亚 (Malaysia) 03 - aceo",
         "🇲🇾 马来西亚 (Malaysia) 04 - aceo",
         "🇲🇾 马来西亚 (Malaysia) 05 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 06 - aceo",
-        "🇲🇾 马来西亚 (Malaysia) 07 - aceo"
+        "🇲🇾 马来西亚 (Malaysia) 06 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
