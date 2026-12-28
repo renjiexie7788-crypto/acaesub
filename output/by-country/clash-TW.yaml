@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - aceo
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - aceo
   server: 136.176.200.17
   port: 1270
   udp: true
@@ -15,17 +26,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 02 - aceo
+  - 🇹🇼 中国台湾 (Taiwan) 03 - aceo
 rules:
 - MATCH,PROXIES
