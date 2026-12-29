@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - aceo",
-      "server": "155.117.141.7",
+      "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,34 +25,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 02 - aceo",
-      "server": "155.117.141.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 03 - aceo",
-      "server": "155.117.141.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - aceo",
+      "tag": "🇮🇳 印度 (India) 02 - aceo",
       "server": "107.181.139.171",
       "server_port": 443,
       "uuid": "78ea4c6f-83ea-4140-889f-5e37287c8325",
@@ -72,6 +46,53 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 03 - aceo",
+      "server": "155.117.141.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - aceo",
+      "server": "155.117.141.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 05 - aceo",
+      "server": "155.117.141.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,7 +100,8 @@
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
         "🇮🇳 印度 (India) 03 - aceo",
-        "🇮🇳 印度 (India) 04 - aceo"
+        "🇮🇳 印度 (India) 04 - aceo",
+        "🇮🇳 印度 (India) 05 - aceo"
       ]
     },
     {
@@ -89,7 +111,8 @@
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
         "🇮🇳 印度 (India) 03 - aceo",
-        "🇮🇳 印度 (India) 04 - aceo"
+        "🇮🇳 印度 (India) 04 - aceo",
+        "🇮🇳 印度 (India) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
