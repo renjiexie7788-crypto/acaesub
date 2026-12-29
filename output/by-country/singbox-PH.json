@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -35,7 +35,33 @@
     {
       "type": "vmess",
       "tag": "🇵🇭 菲律宾 (Philippines) 03 - aceo",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 (Philippines) 04 - aceo",
       "server": "217.119.143.8",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 (Philippines) 05 - aceo",
+      "server": "217.119.143.17",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -52,7 +78,9 @@
         "auto",
         "🇵🇭 菲律宾 (Philippines) 01 - aceo",
         "🇵🇭 菲律宾 (Philippines) 02 - aceo",
-        "🇵🇭 菲律宾 (Philippines) 03 - aceo"
+        "🇵🇭 菲律宾 (Philippines) 03 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 04 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 05 - aceo"
       ]
     },
     {
@@ -61,7 +89,9 @@
       "outbounds": [
         "🇵🇭 菲律宾 (Philippines) 01 - aceo",
         "🇵🇭 菲律宾 (Philippines) 02 - aceo",
-        "🇵🇭 菲律宾 (Philippines) 03 - aceo"
+        "🇵🇭 菲律宾 (Philippines) 03 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 04 - aceo",
+        "🇵🇭 菲律宾 (Philippines) 05 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
