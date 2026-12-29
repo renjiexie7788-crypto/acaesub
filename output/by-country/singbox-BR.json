@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01 - aceo",
-      "server": "103.14.27.77",
+      "server": "151.244.213.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 02 - aceo",
-      "server": "103.14.27.239",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,14 +22,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 03 - aceo",
-      "server": "103.14.27.29",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 04 - aceo",
       "server": "151.244.213.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -37,8 +29,16 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 04 - aceo",
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 05 - aceo",
-      "server": "151.244.213.54",
+      "server": "103.14.27.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,7 +46,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 06 - aceo",
-      "server": "151.244.213.9",
+      "server": "151.244.213.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,14 +62,26 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 08 - aceo",
-      "server": "151.244.213.36",
+      "server": "151.244.213.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇧🇷 巴西 (Brazil) 09 - aceo",
+      "server": "134.65.224.86",
+      "server_port": 33000,
+      "password": "21a94b87-449a-4542-8537-af5f97599d5b",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy1.kipfel.dev",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 10 - aceo",
       "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -77,18 +89,6 @@
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 10 - aceo",
-      "server": "134.65.224.86",
-      "server_port": 33000,
-      "password": "21a94b87-449a-4542-8537-af5f97599d5b",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy1.kipfel.dev",
         "insecure": false
       }
     },

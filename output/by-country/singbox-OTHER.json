@@ -4,22 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - aceo",
-      "server": "104.17.215.148",
+      "server": "104.16.230.132",
       "server_port": 443,
-      "uuid": "e6b39bae-ee37-4565-b8af-8bb35189013b",
-      "security": "auto",
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
       "tls": {
         "enabled": true,
-        "server_name": "raising-brunette-pointing-orbit.trycloudflare.com",
-        "insecure": false
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/e6b39bae-ee37-4565-b8af-8bb35189013b-vmess",
+        "path": "/AXiiovrXQp",
         "headers": {
-          "Host": "raising-brunette-pointing-orbit.trycloudflare.com"
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
         }
       }
     },
