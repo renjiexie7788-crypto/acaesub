@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 02 (家宽) - aceo",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - aceo",
       "server": "de2.lalibobi.online",
       "server_port": 443,
       "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
@@ -34,6 +22,18 @@
           "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
           "short_id": "569eb4ca6edbd45f"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
       }
     },
     {
@@ -68,8 +68,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
-        "🇩🇪 德国 (Germany) 02 (家宽) - aceo",
+        "🇩🇪 德国 (Germany) 01 (家宽) - aceo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo",
         "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - aceo"
       ]
@@ -78,8 +78,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - aceo",
-        "🇩🇪 德国 (Germany) 02 (家宽) - aceo",
+        "🇩🇪 德国 (Germany) 01 (家宽) - aceo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - aceo",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - aceo",
         "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - aceo"
       ],
