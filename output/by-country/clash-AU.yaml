@@ -49,8 +49,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 203.57.51.177
 proxy-groups:
 - name: PROXIES
   type: select
