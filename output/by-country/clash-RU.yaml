@@ -32,7 +32,7 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 04 - aceo
-  server: cdn.playremote.stream
+  server: 95.129.236.176
   port: 443
   udp: true
   type: vless
