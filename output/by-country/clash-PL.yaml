@@ -19,8 +19,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 03 - aceo
-  server: 84.20.4.84
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -41,30 +41,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - aceo
-  server: 178.95.224.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 06 - aceo
-  server: 151.115.90.66
-  port: 7937
-  udp: true
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  servername: rerumox.nl
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 (Poland) 07 - aceo
   server: 54.37.131.126
   port: 80
   udp: true
@@ -77,22 +53,7 @@ proxies:
     path: /
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-- name: 🇵🇱 波兰 (Poland) 08 - aceo
-  server: 80.47.13.5
-  port: 8443
-  udp: true
-  type: vless
-  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
-  tls: true
-  servername: pl01.importmsk.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/stream
-    headers:
-      Host: pl01.importmsk.org
-- name: 🇵🇱 波兰 (Poland) 09 - aceo
+- name: 🇵🇱 波兰 (Poland) 06 - aceo
   server: 151.115.90.48
   port: 7298
   udp: true
@@ -105,31 +66,31 @@ proxies:
     short-id: 8c01e365
   servername: velitkm.com
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - aceo
-  server: 150.251.113.34
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 07 - aceo
+  server: 151.115.90.66
+  port: 7937
   udp: true
   type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 11 - aceo
-  server: 82.118.22.161
-  port: 443
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: rerumox.nl
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 08 - aceo
+  server: 151.115.90.68
+  port: 9193
   udp: true
   type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: perferendisfh.net
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -144,9 +105,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - aceo
   - 🇵🇱 波兰 (Poland) 07 - aceo
   - 🇵🇱 波兰 (Poland) 08 - aceo
-  - 🇵🇱 波兰 (Poland) 09 - aceo
-  - 🇵🇱 波兰 (Poland) 10 - aceo
-  - 🇵🇱 波兰 (Poland) 11 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,8 +118,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - aceo
   - 🇵🇱 波兰 (Poland) 07 - aceo
   - 🇵🇱 波兰 (Poland) 08 - aceo
-  - 🇵🇱 波兰 (Poland) 09 - aceo
-  - 🇵🇱 波兰 (Poland) 10 - aceo
-  - 🇵🇱 波兰 (Poland) 11 - aceo
 rules:
 - MATCH,PROXIES

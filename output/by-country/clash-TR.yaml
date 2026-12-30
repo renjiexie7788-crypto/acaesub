@@ -5,22 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - aceo
-  server: 144.225.242.98
-  port: 38199
+  server: 185.255.94.206
+  port: 64208
   udp: true
   type: vmess
-  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
+  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
   alterId: 0
   cipher: auto
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - aceo
-  server: 185.255.94.206
-  port: 64208
+  server: 144.225.242.98
+  port: 38199
   udp: true
   type: vmess
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
   alterId: 0
   cipher: auto
   network: grpc
@@ -37,30 +37,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 04 - aceo
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 05 - aceo
-  server: 164.5.225.111
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,8 +45,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - aceo
   - 🇹🇷 土耳其 (Turkey) 02 - aceo
   - 🇹🇷 土耳其 (Turkey) 03 - aceo
-  - 🇹🇷 土耳其 (Turkey) 04 - aceo
-  - 🇹🇷 土耳其 (Turkey) 05 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,7 +53,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - aceo
   - 🇹🇷 土耳其 (Turkey) 02 - aceo
   - 🇹🇷 土耳其 (Turkey) 03 - aceo
-  - 🇹🇷 土耳其 (Turkey) 04 - aceo
-  - 🇹🇷 土耳其 (Turkey) 05 - aceo
 rules:
 - MATCH,PROXIES
