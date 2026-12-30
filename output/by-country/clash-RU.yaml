@@ -17,7 +17,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - aceo
   server: 84.75.64.108
   port: 443
@@ -32,20 +32,20 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 04 - aceo
-  server: 95.129.236.176
+  server: 91.215.42.128
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.playremote.stream
+  servername: cdn.dobrotogether.fun
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.playremote.stream
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
