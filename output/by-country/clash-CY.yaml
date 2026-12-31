@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01 - aceo
-  server: 95.174.68.18
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
+  server: 94.183.234.245
   port: 443
   udp: true
   type: vless
-  uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
-    short-id: c074ddac9d44e25d
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇪 阿联酋 (UAE) 01 - aceo
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01 - aceo
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - aceo
 rules:
 - MATCH,PROXIES

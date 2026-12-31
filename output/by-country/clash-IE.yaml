@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   udp: true
   type: vless
@@ -57,7 +57,6 @@ proxies:
   tls: true
   servername: aws95-03d6.ir-learn.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
