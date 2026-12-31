@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - aceo
-  server: 82.40.51.15
-  port: 11371
+  server: 84.75.165.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,17 +16,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 02 - aceo
-  server: 84.75.165.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 03 - aceo
   server: 84.75.165.25
   port: 52014
   udp: true
@@ -39,9 +28,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ''
-- name: 🇳🇴 挪威 (Norway) 04 - aceo
-  server: 84.75.165.17
-  port: 1270
+- name: 🇳🇴 挪威 (Norway) 03 - aceo
+  server: 84.75.165.24
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -50,7 +39,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 05 - aceo
+- name: 🇳🇴 挪威 (Norway) 04 - aceo
   server: 82.40.51.7
   port: 52014
   udp: true
@@ -63,8 +52,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇳🇴 挪威 (Norway) 05 - aceo
+  server: 82.40.51.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 06 - aceo
-  server: 84.75.165.24
+  server: 84.75.165.6
   port: 11371
   udp: true
   type: vmess
@@ -75,7 +75,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 07 - aceo
-  server: 84.75.165.26
+  server: 82.40.51.17
   port: 1270
   udp: true
   type: vmess
@@ -86,7 +86,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 08 - aceo
-  server: 82.40.51.17
+  server: 84.75.165.26
   port: 1270
   udp: true
   type: vmess
