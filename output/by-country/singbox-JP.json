@@ -6,92 +6,16 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01 - aceo",
-      "server": "8.209.198.176",
+      "server": "8.216.9.41",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 02 - aceo",
-      "server": "8.216.8.176",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 03 - aceo",
-      "server": "8.209.236.164",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵 日本 (Japan) 04 - aceo",
-      "server": "163.8.44.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 05 - aceo",
-      "server": "38.207.136.179",
-      "server_port": 443,
-      "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
-          "short_id": "e60808a5876b245d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 06 - aceo",
-      "server": "140.245.91.236",
-      "server_port": 52923,
-      "uuid": "f6c628d0-209d-48cd-bf99-627e96138b8e",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 07 - aceo",
-      "server": "161.33.59.19",
-      "server_port": 443,
-      "uuid": "bf6f8771-654f-4072-a1c9-dadb3b36da56",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4",
-          "short_id": "e295fe30ac8e9c41"
-        }
-      }
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 08 - aceo",
-      "server": "163.8.44.8",
-      "server_port": 1270,
+      "tag": "🇯🇵 日本 (Japan) 02 - aceo",
+      "server": "82.47.148.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -101,62 +25,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 09 - aceo",
-      "server": "177.3.88.104",
-      "server_port": 46977,
-      "uuid": "5ace207a-c6e5-4d76-9341-c0726e628fe1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 10 - aceo",
-      "server": "129.225.216.246",
-      "server_port": 2053,
-      "uuid": "bbeb1d86-f4a6-46c3-adcb-e67290d95ad7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM",
-          "short_id": "4cec9735d61bb53e"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇯🇵 日本 (Japan) 01 - aceo",
-        "🇯🇵 日本 (Japan) 02 - aceo",
-        "🇯🇵 日本 (Japan) 03 - aceo",
-        "🇯🇵 日本 (Japan) 04 - aceo",
-        "🇯🇵 日本 (Japan) 05 - aceo",
-        "🇯🇵 日本 (Japan) 06 - aceo",
-        "🇯🇵 日本 (Japan) 07 - aceo",
-        "🇯🇵 日本 (Japan) 08 - aceo",
-        "🇯🇵 日本 (Japan) 09 - aceo",
-        "🇯🇵 日本 (Japan) 10 - aceo"
+        "🇯🇵 日本 (Japan) 02 - aceo"
       ]
     },
     {
@@ -164,15 +38,7 @@
       "tag": "auto",
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 - aceo",
-        "🇯🇵 日本 (Japan) 02 - aceo",
-        "🇯🇵 日本 (Japan) 03 - aceo",
-        "🇯🇵 日本 (Japan) 04 - aceo",
-        "🇯🇵 日本 (Japan) 05 - aceo",
-        "🇯🇵 日本 (Japan) 06 - aceo",
-        "🇯🇵 日本 (Japan) 07 - aceo",
-        "🇯🇵 日本 (Japan) 08 - aceo",
-        "🇯🇵 日本 (Japan) 09 - aceo",
-        "🇯🇵 日本 (Japan) 10 - aceo"
+        "🇯🇵 日本 (Japan) 02 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

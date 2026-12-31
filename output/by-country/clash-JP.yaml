@@ -5,71 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - aceo
-  server: 8.209.198.176
+  server: 8.216.9.41
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 02 - aceo
-  server: 8.216.8.176
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 03 - aceo
-  server: 8.209.236.164
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 04 - aceo
-  server: 163.8.44.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 05 - aceo
-  server: 38.207.136.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 06 - aceo
-  server: 140.245.91.236
-  port: 52923
-  udp: true
-  type: vless
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 日本 (Japan) 07 - aceo
-  server: 161.33.59.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
-    short-id: e295fe30ac8e9c41
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 08 - aceo
-  server: 163.8.44.8
-  port: 1270
+  server: 82.47.148.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -78,31 +22,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 09 - aceo
-  server: 177.3.88.104
-  port: 46977
-  udp: true
-  type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 10 - aceo
-  server: 129.225.216.246
-  port: 2053
-  udp: true
-  type: vless
-  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-    short-id: 4cec9735d61bb53e
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -110,14 +29,6 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 - aceo
   - 🇯🇵 日本 (Japan) 02 - aceo
-  - 🇯🇵 日本 (Japan) 03 - aceo
-  - 🇯🇵 日本 (Japan) 04 - aceo
-  - 🇯🇵 日本 (Japan) 05 - aceo
-  - 🇯🇵 日本 (Japan) 06 - aceo
-  - 🇯🇵 日本 (Japan) 07 - aceo
-  - 🇯🇵 日本 (Japan) 08 - aceo
-  - 🇯🇵 日本 (Japan) 09 - aceo
-  - 🇯🇵 日本 (Japan) 10 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,13 +36,5 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01 - aceo
   - 🇯🇵 日本 (Japan) 02 - aceo
-  - 🇯🇵 日本 (Japan) 03 - aceo
-  - 🇯🇵 日本 (Japan) 04 - aceo
-  - 🇯🇵 日本 (Japan) 05 - aceo
-  - 🇯🇵 日本 (Japan) 06 - aceo
-  - 🇯🇵 日本 (Japan) 07 - aceo
-  - 🇯🇵 日本 (Japan) 08 - aceo
-  - 🇯🇵 日本 (Japan) 09 - aceo
-  - 🇯🇵 日本 (Japan) 10 - aceo
 rules:
 - MATCH,PROXIES
