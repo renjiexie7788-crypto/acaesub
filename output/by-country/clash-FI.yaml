@@ -28,6 +28,30 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - aceo
+  server: 144.31.150.14
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - aceo
+  server: 144.31.150.14
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi-outgress.cdn.msemse.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +59,8 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
+  - 🇫🇮 芬兰 (Finland) 03 - aceo
+  - 🇫🇮 芬兰 (Finland) 04 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +68,7 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - aceo
   - 🇫🇮 芬兰 (Finland) 02 - aceo
+  - 🇫🇮 芬兰 (Finland) 03 - aceo
+  - 🇫🇮 芬兰 (Finland) 04 - aceo
 rules:
 - MATCH,PROXIES

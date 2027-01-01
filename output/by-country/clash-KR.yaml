@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷 韩国 (South Korea) 02 - aceo
-  server: 141.164.54.56
+  server: 158.247.239.153
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷 韩国 (South Korea) 03 - aceo
-  server: 158.247.239.153
+  server: 141.164.54.56
   port: 19999
   udp: true
   type: ss
@@ -39,7 +39,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇰🇷 韩国 (South Korea) 05 - aceo
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   udp: true
   type: vmess
@@ -50,8 +50,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 06 - aceo
-  server: 141.164.54.56
-  port: 11371
+  server: 141.164.34.105
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -61,7 +61,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 07 - aceo
-  server: 64.176.226.66
+  server: 141.164.37.134
   port: 52014
   udp: true
   type: vless
@@ -85,14 +85,28 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 09 - aceo
-  server: 132.226.226.189
-  port: 50160
+  server: 158.247.233.85
+  port: 1270
   udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: www.bing.com,kr
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 10 - aceo
+  server: 64.176.226.66
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 11 - aceo
   server: 158.247.239.153
   port: 52014
   udp: true
@@ -105,8 +119,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 11 - aceo
-  server: 141.164.37.134
+- name: 🇰🇷 韩国 (South Korea) 12 - aceo
+  server: 64.176.226.66
   port: 52014
   udp: true
   type: vless
@@ -117,18 +131,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 12 - aceo
-  server: 141.164.37.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇰🇷 韩国 (South Korea) 13 - aceo
   server: 158.247.218.240
   port: 52014
@@ -143,6 +146,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 14 - aceo
+  server: 140.238.2.81
+  port: 39892
+  udp: true
+  type: vmess
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+- name: 🇰🇷 韩国 (South Korea) 15 - aceo
+  server: 158.247.239.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 16 - aceo
   server: 158.247.197.93
   port: 52014
   udp: true
@@ -155,51 +180,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 15 - aceo
-  server: 158.247.233.85
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 16 - aceo
-  server: 158.247.239.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 17 - aceo
-  server: 64.176.226.66
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 18 - aceo
-  server: 158.247.233.85
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 19 - aceo
   server: 203.227.191.97
   port: 443
   udp: true
@@ -212,6 +193,55 @@ proxies:
     short-id: 48a23b8e56c6a285
   servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 18 - aceo
+  server: 158.247.225.206
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 19 - aceo
+  server: 158.247.218.240
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 20 - aceo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189%2ckr%2ckr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 21 - aceo
+  server: 141.164.54.56
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 22 - aceo
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -236,6 +266,9 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 17 - aceo
   - 🇰🇷 韩国 (South Korea) 18 - aceo
   - 🇰🇷 韩国 (South Korea) 19 - aceo
+  - 🇰🇷 韩国 (South Korea) 20 - aceo
+  - 🇰🇷 韩国 (South Korea) 21 - aceo
+  - 🇰🇷 韩国 (South Korea) 22 - aceo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -260,5 +293,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 17 - aceo
   - 🇰🇷 韩国 (South Korea) 18 - aceo
   - 🇰🇷 韩国 (South Korea) 19 - aceo
+  - 🇰🇷 韩国 (South Korea) 20 - aceo
+  - 🇰🇷 韩国 (South Korea) 21 - aceo
+  - 🇰🇷 韩国 (South Korea) 22 - aceo
 rules:
 - MATCH,PROXIES
