@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - aceo",
-      "server": "136.176.200.9",
+      "server": "136.176.200.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -40,6 +40,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - aceo",
+      "server": "136.176.200.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - aceo",
       "server": "136.176.200.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -52,7 +65,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - aceo",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - aceo",
       "server": "136.176.200.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -72,19 +85,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - aceo",
-      "server": "136.176.200.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 07 - aceo",
       "server": "vpn-tw-002.fastervpn.world",
@@ -92,7 +92,19 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "whatsapp.com",
+        "server_name": "127.0.0.1",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - aceo",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
         "insecure": true
       }
     },
@@ -107,7 +119,8 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - aceo",
         "🇹🇼 中国台湾 (Taiwan) 05 - aceo",
         "🇹🇼 中国台湾 (Taiwan) 06 - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 07 - aceo"
+        "🇹🇼 中国台湾 (Taiwan) 07 - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 08 - aceo"
       ]
     },
     {
@@ -120,7 +133,8 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - aceo",
         "🇹🇼 中国台湾 (Taiwan) 05 - aceo",
         "🇹🇼 中国台湾 (Taiwan) 06 - aceo",
-        "🇹🇼 中国台湾 (Taiwan) 07 - aceo"
+        "🇹🇼 中国台湾 (Taiwan) 07 - aceo",
+        "🇹🇼 中国台湾 (Taiwan) 08 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
