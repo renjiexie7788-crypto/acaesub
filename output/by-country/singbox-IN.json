@@ -51,13 +51,35 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - aceo",
+      "server": "217.217.250.170",
+      "server_port": 443,
+      "uuid": "0fcaa241-ef61-41a2-89b8-55e8e668ead8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro",
+          "short_id": "79ce32eef8138ae8"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo",
+        "🇮🇳 印度 (India) 04 - aceo"
       ]
     },
     {
@@ -66,7 +88,8 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - aceo",
         "🇮🇳 印度 (India) 02 - aceo",
-        "🇮🇳 印度 (India) 03 - aceo"
+        "🇮🇳 印度 (India) 03 - aceo",
+        "🇮🇳 印度 (India) 04 - aceo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

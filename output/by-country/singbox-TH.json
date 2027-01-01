@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 01 - aceo",
-      "server": "82.110.49.7",
+      "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 02 - aceo",
-      "server": "82.110.49.16",
+      "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -36,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -48,8 +48,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 03 - aceo",
-      "server": "82.110.49.17",
-      "server_port": 1270,
+      "server": "82.110.49.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -61,8 +61,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 04 - aceo",
-      "server": "82.110.49.15",
-      "server_port": 11371,
+      "server": "82.110.49.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -96,7 +96,7 @@
         "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
