@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -67,14 +67,15 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 05 - aceo",
-      "server": "172.235.244.154",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "server": "87.229.48.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "ja.freeguard.org",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -94,8 +95,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 07 - aceo",
-      "server": "87.229.48.17",
-      "server_port": 1270,
+      "server": "87.229.48.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -105,15 +106,14 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇮🇩 印尼 (Indonesia) 08 - aceo",
-      "server": "87.229.48.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "172.235.244.154",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "ja.freeguard.org",
         "insecure": false
       }
     },
