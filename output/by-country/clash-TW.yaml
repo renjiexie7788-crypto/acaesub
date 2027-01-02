@@ -23,8 +23,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - aceo
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -47,17 +47,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - aceo
-  server: 136.176.200.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - aceo
   server: 136.176.200.6
   port: 11371
   udp: true
@@ -68,14 +57,25 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - aceo
-  server: vpn-tw-002.fastervpn.world
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - aceo
+  server: 160.187.100.109
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: whatsapp.com
+  sni: 127.0.0.1
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - aceo
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
