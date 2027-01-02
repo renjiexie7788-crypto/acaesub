@@ -25,7 +25,7 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: firefox
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - aceo
-  server: 151.245.149.8
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
@@ -36,20 +36,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - aceo
-  server: 3.10.88.113
-  port: 443
+  server: 151.245.149.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: dc928b4f-eb57-4323-922f-431402cfb5b6
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: aws22-55f9.ir-learn.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - aceo
-  server: aws23-5f99.ir-learn.com
+  server: 34.255.236.200
   port: 443
   udp: true
   type: vless
@@ -62,16 +60,18 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
 - name: 🇮🇪 爱尔兰 (Ireland) 06 - aceo
-  server: 151.245.149.17
-  port: 1270
+  server: 3.10.88.113
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: dc928b4f-eb57-4323-922f-431402cfb5b6
   tls: true
-  servername: xmfhlpy.com
+  servername: aws22-55f9.ir-learn.com
   skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
 proxy-groups:
 - name: PROXIES
   type: select
